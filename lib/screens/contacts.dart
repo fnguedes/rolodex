@@ -1,7 +1,6 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:rolodex/data/contact_group.dart';
 
-import '../data/contact_group.dart';
 import '../main.dart';
 import '../data/contact.dart';
 

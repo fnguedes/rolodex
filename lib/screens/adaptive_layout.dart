@@ -3,10 +3,6 @@ import 'package:rolodex/screens/contact_groups.dart';
 
 import 'contacts.dart';
 
-import 'package:cupertino_ui/cupertino_ui.dart';
-
-import 'contact_groups.dart';
-
 const largeScreenMinWidth = 600;
 
 class AdaptiveLayout extends StatefulWidget {
